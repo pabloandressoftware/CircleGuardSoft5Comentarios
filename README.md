@@ -311,3 +311,7 @@ explica cuenta/cuotas, bootstrap S3/DynamoDB, k3s, kubeconfigs, bloqueo,
 idempotencia y apagado/destroy. La [evidencia](docs/evidencias/hu-17.md) distingue
 validación local de aprovisionamiento real pendiente. Las configuraciones AWS
 son plantillas que requieren cuenta y presupuesto confirmados.
+
+## Jira del proyecto
+
+[Abrir Jira (seraph.atlassian.net)](https://seraph.atlassian.net/?continue=https%3A%2F%2Fseraph.atlassian.net%2Fwelcome%2Fsoftware%3FprojectId%3D10000&atlOrigin=eyJpIjoiYWY4MGVkMmZlY2I1NDQwNWI1YjBmOTk4ZDNiNDc1MTgiLCJwIjoiamlyYS1zb2Z0d2FyZSJ9)
